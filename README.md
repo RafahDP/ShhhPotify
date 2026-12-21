@@ -1,5 +1,9 @@
 # Shhhpotify
 
+> [!WARNING]
+> **Projeto em desenvolvimento — este projeto ainda não está concluído.**
+> A implementação atual é experimental e incompleta. Nem todas as funcionalidades descritas abaixo estão disponíveis ou foram totalmente testadas.
+
 Automatically lowers Spotify's volume when an ad starts playing, so you can keep gaming without the ad blasting your ears. Built with Python, pygetwindow and pycaw.
 
 ## The problem
@@ -16,7 +20,7 @@ It does not block, skip or mute ads — the ad keeps playing, just quieter. It o
 
 ## Status
 
-Study project, in development — built by hand as a first hands-on Python project.
+**Status: não concluído (em desenvolvimento).** Este é um projeto de estudo criado como primeiro projeto prático em Python, e a implementação ainda está incompleta.
 
 - [x] Discover how Spotify's window title behaves during music, ads and pause
 - [x] Detect ads from the window title
