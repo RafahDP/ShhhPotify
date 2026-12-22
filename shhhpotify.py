@@ -16,7 +16,6 @@ while True:
     for titles in windows_titles:
         pid = wintypes.DWORD()
         ctypes.windll.user32.GetWindowThreadProcessId(titles._hWnd, ctypes.byref(pid))
-        print(titles.title, titles._hWnd, pid.value)
         if pid.value == sessionPid:
             if titles.title == "Spotify Free":
                 print("musica pausada")
